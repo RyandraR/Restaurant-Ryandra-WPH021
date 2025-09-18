@@ -1,6 +1,6 @@
 🍽️ Ryandra Restaurant
 
-Welcome to Willy Restaurant, a modern restaurant web application built with Vite, React, and TypeScript. This project aims to provide a smooth and interactive experience for customers and restaurant staff alike.
+Welcome to Ryandra Restaurant, a modern restaurant web application built with Vite, React, and TypeScript. This project aims to provide a smooth and interactive experience for customers and restaurant staff alike.
 
 🌐 Live Demo
 
