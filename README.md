@@ -1,11 +1,11 @@
-🍽️ Willy Restaurant
+🍽️ Ryandra Restaurant
 
 Welcome to Willy Restaurant, a modern restaurant web application built with Vite, React, and TypeScript. This project aims to provide a smooth and interactive experience for customers and restaurant staff alike.
 
 🌐 Live Demo
 
 Check out the live application here:
-👉 https://willy-restaurant.vercel.app/
+👉 restaurant-ryandra-wph-021.vercel.app
 
 🛠️ Technologies Used
 
@@ -17,8 +17,7 @@ Styling: Tailwind CSS
 
 Routing: React Router
 
-API: RESTful API (Foody API
-)
+API: RESTful API (Foody API)
 
 ⚙️ Key Features
 
@@ -40,8 +39,8 @@ Follow these steps to run the project locally:
 
 Clone the repository:
 
-git clone https://github.com/willyindra50/willy-restaurant.git
-cd willy-restaurant
+git clone https://github.com/RyandraR/Restaurant-Ryandra-WPH021
+cd ryandra-restaurant
 
 Install dependencies:
 
